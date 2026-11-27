@@ -39,10 +39,10 @@ import sys
 
 NL = chr(10)
 
-#: Согласованная пара Bot API 10.4 и TDLib 1.8.70 (layer 233).
+#: Согласованная пара Bot API 10.5 и TDLib 1.8.71 (layer 234).
 #: В adlib перенесён этот TD snapshot с сохранением транспорта и ключа Ansible.
-UPSTREAM_REF = '7232881b39dfcd048a0d569f1983c5184249ee05'          # Bot API 10.4, 09.11.2026
-UPSTREAM_TD = 'c8828d50f5eac2fc7089ce1089d7ce9095c61b5e'
+UPSTREAM_REF = '5df614c91dab8662cfbb24a501ec89949fdcfebb'          # Bot API 10.5, 22.11.2026
+UPSTREAM_TD = 'f10611ee1f03f91ddae8185483a1ccfd3d664668'
 
 #: Единственное преобразование, которым наш форк отличается от апстрима.
 RENAMES_SOURCES = [('as-bot-api/', 'telegram-bot-api/')]
